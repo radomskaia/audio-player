@@ -1,0 +1,16 @@
+.pagination {
+  display: flex;
+}
+
+.cards-list.pets-page {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  column-gap: 4rem;
+  row-gap: 3rem;
+}
+
+.pagination {
+  gap: 2rem;
+}
+
+/*# sourceMappingURL=our-pets.css.map */
